@@ -1,4 +1,4 @@
-# Hi, I'm {{FULL_NAME}}
+# Hi, I'm Ukeme Ekanem
 
 **Business Data Analyst · Banking & Financial Services · SQL · Power BI · Data Warehousing**
 
@@ -10,7 +10,7 @@ dashboards, plus the SQL and SSIS pipelines that feed them.
 Each project here uses **synthetic or public data** and is modelled on a real business problem
 from financial services. None of them contains employer or customer data.
 
-📍 {{LOCATION}} ({{TIMEZONE}}) · Open to remote roles
+📍 West Africa · Open to remote roles
 
 ---
 
@@ -35,11 +35,9 @@ from financial services. None of them contains employer or customer data.
 
 | Project | Business question | Stack |
 |---|---|---|
+| [SQL Data Engineering & ETL](https://github.com/Ukay-dot/sql-data-engineering) | How do you load daily banking data into a warehouse so that reports are complete, reconciled and traceable? A T-SQL pipeline with 19 data-quality rules, customer history (SCD Type 2), control-total reconciliation and all-or-nothing daily loads, tested in CI. | T-SQL · SQL Server · pytest |
 | [Banking Financial Performance Analytics](https://github.com/Ukay-dot/banking-financial-analytics) | How are branches and business lines performing against budget, and what drives cost-to-income? | SQL Server · Power BI · DAX |
 | [Retail Banking Transaction Analytics](https://github.com/Ukay-dot/retail-banking-analytics) | Which customers are active, which are drifting toward dormancy, and how is channel usage shifting? | SQL · Python (pandas) |
-| [SQL Data Engineering & ETL](https://github.com/Ukay-dot/sql-data-engineering) | How do you load banking data into a warehouse reliably, with validation, history and reconciliation? | T-SQL · SQL Server |
-
-<!-- Each row gets a one-line key finding once that project is complete. -->
 
 ## Currently
 
@@ -48,4 +46,4 @@ from financial services. None of them contains employer or customer data.
 
 ## Get in touch
 
-[LinkedIn]({{LINKEDIN_URL}}) · [Email](mailto:{{PUBLIC_EMAIL}}) <!-- · [Portfolio]({{PORTFOLIO_URL}}) -->
+[LinkedIn](https://www.linkedin.com/in/ukeme-ekanem-249b79197/) · [Email](mailto:ekanemukeme75@gmail.com)
