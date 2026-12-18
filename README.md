@@ -37,7 +37,7 @@ from financial services. None of them contains employer or customer data.
 |---|---|---|
 | [SQL Data Engineering & ETL](https://github.com/Ukay-dot/sql-data-engineering) | How do you load daily banking data into a warehouse so that reports are complete, reconciled and traceable? A T-SQL pipeline with 19 data-quality rules, customer history (SCD Type 2), control-total reconciliation and all-or-nothing daily loads, tested in CI. | T-SQL · SQL Server · pytest |
 | [Banking Financial Performance Analytics](https://github.com/Ukay-dot/banking-financial-analytics) | Why did a bank miss its profit budget? Branch profitability, net interest margin, cost-to-income and cost of risk from a monthly general ledger, with a profit bridge, tested KPI logic and a Power BI model. | SQL Server · Power BI · DAX · pytest |
-| [Retail Banking Transaction Analytics](https://github.com/Ukay-dot/retail-banking-analytics) | Which customers are active, which are drifting toward dormancy, and how is channel usage shifting? | SQL · Python (pandas) |
+| [Retail Banking Transaction Analytics](https://github.com/Ukay-dot/retail-banking-analytics) | Which customers are drifting away, and can we spot them before they go? Activity, channel migration, RFM segmentation and early-warning rules tested on the months that follow, from a year of current-account transactions. | SQL (DuckDB) · Python (pandas) · pytest |
 
 ## Currently
 
